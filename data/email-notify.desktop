@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Email Notify
+Comment=Read-only multi-mailbox unread monitor, one click jumps to webmail
+Exec=email-notify
+Icon=email-notify
+Terminal=false
+Type=Application
+Categories=Network;Email;
+StartupNotify=true
